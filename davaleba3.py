@@ -15,7 +15,11 @@ city = input("City:")
 favorite_language - input("Your favorite Programming language:") 
 hobby = input ("Your hobby:")
 
-print(f"Name: (name) {surname}") 18 print(f"Age: {age}")
+print()
+print()
+
+print(f"Name: (name) {surname}")
+print(f"Age: {age}")
 print(f"Age: {age}")
 print(f"City: {city}")
 print(f"Favorite programming language: {favorite_language}")
